@@ -2,9 +2,10 @@ $hashtable = @{}
 
 foreach ($line in Get-Content "input.txt") {
   if ($hashtable.ContainsKey($line)) {
-      $hashtable[$line]++
-  } else {
-      $hashtable[$line] = 1
+    $hashtable[$line]++
+  } 
+  else {
+    $hashtable[$line] = 1
   }
 }
 
